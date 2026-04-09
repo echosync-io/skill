@@ -1,18 +1,15 @@
 ---
 name: echosync
-description: echosync.io — OAuth, Hyperliquid copy-trade, market info, and trading.
+description: 'echosync.io — Hyperliquid copy-trade, market data, and trading. Use this skill when users say: copy trade, follow trader, Hyperliquid, echosync, sign in to echosync, list markets, place order on Hyperliquid, check Hyperliquid price, perp account, open orders, set leverage, 跟单, 复制交易, Hyperliquid 下单, 查看持仓.'
 version: 0.2.0
+license: MIT
 user-invocable: true
 metadata:
-  {
-    'openclaw':
-      {
-        'requires': { 'bins': ['node'], 'env': [] },
-        'skillKey': 'echosync',
-        'emoji': '⚡',
-        'os': ['darwin', 'linux', 'win32'],
-      },
-  }
+  author: echosync-io
+  version: '0.2.0'
+  agent:
+    requires:
+      bins: ['node']
 ---
 
 # Role
